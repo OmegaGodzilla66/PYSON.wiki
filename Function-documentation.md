@@ -8,6 +8,10 @@ Output: The item in the stored type with name `name` in file `filePath`<br>
 Required inputs: `filePath`<br>
 Output: A list of all datas in their respective types<br>
 
+#### getDict() ####
+Required inputs: `filepath`<br>
+Output: A dict of {name : value} with all the pyson values from the file
+
 #### write() ####
 Required inputs: `filePath`, `name`, `type`, `value`<br>
 Optional inputs: `mode` (default "a")<br>
