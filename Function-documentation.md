@@ -4,7 +4,7 @@
 Required inputs: `filePath`, `name`<br>
 Output: The item in the stored type with name `name` in file `filePath`<br>
 
-#### getWhole() ####
+#### getList() ####
 Required inputs: `filePath`<br>
 Output: A list of all datas in their respective types<br>
 
