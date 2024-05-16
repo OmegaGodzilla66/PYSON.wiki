@@ -15,7 +15,7 @@ import pyson_data as pyson
 ```
 Once you have imported the pyson-data package, you can verify the installation by setting up your first pyson file!
 ```python
-pyson.write("test.pyson", "Hello", "String", "World")
+pyson.write("test.pyson", "Hello", "str", "World")
 ```
 
 From then, you are ready to start reading and writing pyson in your .pyson files!
