@@ -18,4 +18,4 @@ Once you have imported the pyson-data package, you can verify the installation b
 pyson.write("test.pyson", "Hello", "str", "World")
 ```
 
-From then, you are ready to start reading and writing pyson in your .pyson files!
+From there, you are ready to start reading and writing pyson in your .pyson files!
